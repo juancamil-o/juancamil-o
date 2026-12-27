@@ -8,6 +8,7 @@ I build data and AI platforms where there was only Excel and scattered files.
 | Project | What it does | Built with |
 |---------|--------------|------------|
 | [secop-ii-lakehouse](https://github.com/juancamil-o/secop-ii-lakehouse) | Loads Colombia's public contracts every day and records every change to each contract: extensions, added money, suspensions, transfers and early terminations. Tested on real public data. | AWS (Lambda, Step Functions, S3, Glue, Athena), dbt, DuckDB, Terraform |
+| [wearable-health-datapipeline](https://github.com/juancamil-o/wearable-health-datapipeline) | Turns raw wearable study exports (steps, heart rate, sleep, surveys) into analysis-ready tables, with data profiling, quality rules and every design decision recorded. A take-home assessment, published with permission. | Python, DuckDB, SQL, Docker, GitHub Actions |
 | [agent-checks-demo](https://github.com/juancamil-o/agent-checks-demo) | Two Claude Code agents check a made-up scholarship assignment. Scripts do the counting, the model explains what it found, and a person closes every alert. All data is invented. | Claude Code, Python, pandas |
 
 ## Work with private code
