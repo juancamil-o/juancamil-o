@@ -3,6 +3,8 @@
 Data and AI engineer in Colombia, working with US teams.
 I build data and AI platforms where there was only Excel and scattered files.
 
+**Portfolio, with case studies and demos: [juancamil-o.github.io](https://juancamil-o.github.io)**
+
 ## Public projects
 
 | Project | What it does | Built with |
@@ -32,5 +34,6 @@ Most of what I build is private. In short:
 
 ## Contact
 
+[Portfolio](https://juancamil-o.github.io) ·
 [LinkedIn](https://www.linkedin.com/in/juan-camilo-pimienta-g/) ·
 [Medium](https://medium.com/@juancamilo110599)
