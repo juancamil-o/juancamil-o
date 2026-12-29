@@ -20,17 +20,16 @@ Most of what I build is private. In short:
 - **One golden record per student** across six scholarship programs that each kept their own
   spreadsheets, tested with dbt and served through an API (Agencia Atenea).
 - **12 investment data sources behind a liquidity model**, each with its own schedule and quirks
-  (North American asset manager, via Sombra).
+  (RBC, via Sombra).
 - **AI agents with human review** that check scholarship assignments before any seat is given
   out (Agencia Atenea, pilot). `agent-checks-demo` is an open rebuild of the idea.
 - **Carrier integrations on Kafka events** for a logistics platform (Inxeption).
 
 ## Tools I use most
 
-- **Data platforms:** Databricks, Spark, Delta Lake, dbt
+- **Data platforms:** Databricks, Snowflake, Spark, Delta Lake, dbt
 - **Cloud and infrastructure:** AWS, OCI, Terraform
 - **Orchestration and events:** Airflow, Step Functions, Kafka
-- **Learning now:** Snowflake
 
 ## Contact
 
